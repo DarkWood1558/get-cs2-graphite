@@ -202,6 +202,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Counter-Strike 2 · Updated 2026-12-02 · Shared under the MIT License*
+*Counter-Strike 2 · Updated 2026-12-03 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-02 -->
+<!-- last reviewed 2026-12-03 -->
